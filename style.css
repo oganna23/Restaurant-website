@@ -55,7 +55,7 @@ Navbar
 ================================================= */
 .hero{
     height: 100vh;
-    background-image: url(images/burger.png);
+    background-image: url(images/burger2.jpg);
     background-size: cover;
     background-position:center;
     display: flex;
@@ -555,7 +555,7 @@ REESPONSIVE DESIGN
    /* ==============================================
     SMALL PHONES
 ================================================= */
-}
+
 @media( max-width: 500px) { 
     .hero-buttons{ 
         flex-direction: column;
