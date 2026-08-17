@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Delicious Bites Restaurant </title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="images/pizza3.jpg">
+    <link rel="icon" type="image/x-icon" href="images/favicon_restaurant.jpeg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   
 </head>
 <body>
     <header>
@@ -14,13 +15,10 @@
             <a href="#home" class="logo">
                 Delicious bites
             </a>
-               <!--Hambuerger button-->
-               <input type="checkbox" id="menu-toggle">
-               <label for="menu-toggle" class="menu-icon">
-               =
-               </label>
+               <!--Hamburger button-->
+              
                <!--Navigation Links-->
-            <ul class="nav-links">
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#home"><i class="fa-solid fa-house"></i>&nbsp;Home</a></li>
                 <li><a href="#about"><i class="fa-solid fa-circle-info"></i>&nbsp;Abouts</a></li>
                 <li><a href="#menu"><i class="fa-solid fa-clipboard"></i>&nbsp;Menu</a></li>
@@ -32,6 +30,9 @@
                     </a>
                 </li>
             </ul>
+            <button class="hamburger">
+                <i class="fa-solid fa-bars" id="hamburger"></i>
+            </button>
         </nav> 
     </header>
          <main>
@@ -227,5 +228,13 @@
     </div>
 </footer>
 </main>
+<script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+     hamburger.addEventListener("click", () => {
+          navLinks.classList.toggle("active");        
+     });  
+</script>
 </body>
 </html>
